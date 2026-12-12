@@ -70,6 +70,8 @@ function move(step){if(visible.length>1)show(visible[(visible.indexOf(index)+ste
 $('#prev').onclick=()=>move(-1);$('#next').onclick=()=>move(1);
 $('#close').onclick=()=>popup.close();
 popup.addEventListener('click',e=>{if(e.target===popup)popup.close()});
-popup.onclose=()=>{(cards[index]||focusOrigin).focus({preventScroll:true})};
+popup.onclose=()=>{(cards[index]||focusOrigin).focus()};
 popup.addEventListener('keydown',e=>{if(['ArrowRight','ArrowLeft'].includes(e.key)){e.preventDefault(); move(e.key==='ArrowRight'?1:-1)}});
 $('#which').setAttribute('aria-live','polite');
+const direct = Number(new URLSearchParams(location.search).get('slot'));
+if(Number.isInteger(direct) && direct>0 && direct<=cards.length)cards[direct-1].click();
