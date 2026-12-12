@@ -12,7 +12,7 @@ button:disabled{cursor:default;opacity:.4}
 :focus-visible{outline:3px solid #3c74f2;outline-offset:4px}
 svg{width:1.22em;height:1.22em;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.8;flex:none}
 .wrap{width:min(1100px,92%);margin:auto}
-.floating,.floating summary,.actions,.actions a,figcaption,.expand,.staff,.filters,.controls,.search,.tail,.tail a,.private,.toolbar,.legend,.modes,.camera,footer,button{display:flex;align-items:center}
+.floating,.floating summary,.actions,.actions a,figcaption,.expand,.staff,.filters,.controls,.search,.tail,.private,.toolbar,.legend,.modes,.camera,footer,button{display:flex;align-items:center}
 .floating{position:fixed;right:clamp(16px,2.5vw,52px);top:18px;gap:8px;z-index:8}
 .floating summary,#lang,.floating nav{border:1px solid #d6deef;background:#ffffffef;box-shadow:0 5px 21px #233b7d0c;color:#263964;font-weight:600;font-size:14px;backdrop-filter:blur(16px)}
 #lang,.floating summary{height:41px;border-radius:30px}
@@ -88,8 +88,7 @@ th a{gap:12px}
 [data-kind=lab] .mark{background:#fff5d9;color:#805608}
 .open{color:#6e81ac;width:16px}
 tbody tr{transition:background-color .2s}
-tbody tr:hover,tr:target,tr.selected{background:#f7faff}
-tbody tr.selected{box-shadow:inset 3px 0 var(--blue)}
+tbody tr:hover,tr:target{background:#f7faff}
 th a:hover{color:#1768e4}
 td{color:#3b4e69}
 .private{gap:5px;font-size:13px;color:#57698a}
@@ -99,8 +98,7 @@ td:last-child,th:last-child{width:84px;text-align:center;padding-inline:12px}
 .empty{text-align:center;padding:30px}
 .empty button{display:inline;color:var(--blue);text-decoration:underline}
 .tail,.legend{padding:15px 28px;color:#62718d;font-size:13px;border-top:1px solid var(--light)}
-.tail a{gap:5px;font-weight:650;color:#24489b}
-.tail a:hover,footer a:hover{text-decoration:underline}
+footer a:hover{text-decoration:underline}
 .toolbar{padding:14px 18px;border-bottom:1px solid var(--light)}
 .camera button{font-size:20px;border:1px solid var(--light)}
 .camera svg{width:17px}

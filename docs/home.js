@@ -73,9 +73,4 @@
     e.preventDefault();q.focus();q.select();
    }
  });
- const old=new URLSearchParams(location.search).get('slot');
- if(old&&/^(0?[1-6])$/.test(old)){
-  const row=rows[Number(old)-1];row.classList.add('selected');
-  requestAnimationFrame(()=>row.scrollIntoView({block:'center'}));
- }
 })();

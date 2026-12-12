@@ -17,6 +17,4 @@
 | 感知与设备 | [fast-livo2-lvba-fisheye](https://github.com/Silver-Wolf-999/fast-livo2-lvba-fisheye) · [Handheld](https://github.com/Silver-Wolf-999/Handheld) |
 | 实验 | [test](https://github.com/Silver-Wolf-999/test) |
 
-[私有汇总仓库 ↗](https://github.com/Silver-Wolf-999/Silver-Wolf-Workspace)
-
 <sub>封面《蓝调街角》 · 山田凉 ·《孤独摇滚！》非官方同人插画</sub>
