@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Silver-Wolf-999 · 项目选择</title>
+<meta name="theme-color" content="#0c0925">
+<meta name="description" content="Silver-Wolf-999 的三维视觉与设备项目导航。">
+<link rel="icon" href="art/05.webp">
+<link rel="stylesheet" href="style.css"><script src="deck.js" defer></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 018 0v3M12 14v3"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="pad" viewBox="0 0 24 24"><path d="M8 5h8c3 0 4 2 5 7l1 5c.2 3-3 3-4 2l-3-3H9l-3 3c-1 1-4.2 1-4-2l1-5c1-5 2-7 5-7ZM6 11h4m-2-2v4m7-1h.1m2-2h.1"/></symbol>
+</defs></svg>
+<header><div class="wrap top">
+<a class="brand" href="https://github.com/Silver-Wolf-999"><svg><use href="#pad"/></svg>Silver-Wolf-999</a>
+<div class="tools"><button id="motion" aria-pressed="true">动效开启</button>
+<a class="hub" href="https://github.com/Silver-Wolf-999/Silver-Wolf-Workspace"><svg><use href="#lock"/></svg>私有工作区<svg><use href="#arrow"/></svg></a></div>
+</div></header>
+<main class="wrap">
+<div class="hero"><img src="art/banner.webp" width="2172" height="724" alt="Silver Wolf LV.999 · 银狼" fetchpriority="high"></div>
+<div class="meta"><span>COMPUTER VISION <b>✦</b> 3D RECONSTRUCTION</span><span class="signal" aria-hidden="true">♥ ♥ ♥</span></div>
+<section aria-labelledby="title">
+<div class="bar"><h1 id="title"><i aria-hidden="true"></i>选择项目 <small id="count">06</small></h1>
+<div class="filters" role="group" aria-label="项目分类"><button aria-pressed="true">全部</button><button aria-pressed="false">三维重建</button><button aria-pressed="false">感知与设备</button><button aria-pressed="false">实验</button></div></div>
+<div class="grid" id="grid"></div>
+<noscript>请启用 JavaScript 使用交互界面，或<a href="https://github.com/Silver-Wolf-999">访问 GitHub 主页</a>。</noscript>
+<div class="info"><span><svg><use href="#lock"/></svg>项目代码仅对已获授权的账号开放</span><span class="keys"><kbd>←</kbd><kbd>→</kbd> 切换项目　<kbd>Enter</kbd> 打开详情</span></div>
+<p id="live" class="sr" aria-live="polite"></p>
+</section>
+<footer><a href="https://github.com/Silver-Wolf-999">GitHub 主页 ↗</a><span>银狼 LV.999 ·《崩坏：星穹铁道》非官方同人设计</span></footer>
+</main>
+<dialog id="detail" aria-labelledby="which"><div class="inside">
+<button id="close" aria-label="关闭详情" autofocus>×</button>
+<div id="slide"><img id="item" alt=""><div id="stage"></div><h2 id="which"></h2><p id="kind"></p></div>
+<a id="project"><svg><use href="#lock"/></svg>打开工作区目录<svg><use href="#arrow"/></svg></a>
+<div class="pager"><button id="prev" aria-label="上一个项目">←</button><a id="source">原始仓库 ↗</a><button id="next" aria-label="下一个项目">→</button></div>
+</div></dialog>
+</body></html>
